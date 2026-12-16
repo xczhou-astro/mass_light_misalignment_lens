@@ -11,15 +11,8 @@ legacy/
 # clump_catalog/, F*_coadd_resampled/, F*_coadd/
 # (All 8 cutout/PSF directories F090W..F444W are ~100 KB each and kept by default)
 
-# coadds/: keep code only
-coadds/*
-!coadds/code/
-coadds/code/*
-!coadds/code/*.py
-!coadds/code/requirements-coadd.txt
-!coadds/code/spectra/
-coadds/code/spectra/*
-!coadds/code/spectra/*.py
+# coadds/: excluded from GitHub (archived in full data release)
+coadds/
 
 # sed_fitting/: keep code only
 sed_fitting/*

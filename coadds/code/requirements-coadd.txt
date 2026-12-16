@@ -1,5 +1,0 @@
-numpy>=2.0
-astropy>=6.0
-drizzle==3.0.0
-matplotlib>=3.8
-scipy>=1.11
